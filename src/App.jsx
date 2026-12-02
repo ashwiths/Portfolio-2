@@ -29,17 +29,9 @@ export default function App() {
     window.__lenis = lenis;
 
     let rafId;
-    let lastTime = performance.now();
-    const targetFps = 60;
-    const interval = 1000 / targetFps;
-
     function raf(time) {
+      lenis.raf(time);
       rafId = requestAnimationFrame(raf);
-      const delta = time - lastTime;
-      if (delta >= interval) {
-        lastTime = time - (delta % interval);
-        lenis.raf(time);
-      }
     }
     rafId = requestAnimationFrame(raf);
 

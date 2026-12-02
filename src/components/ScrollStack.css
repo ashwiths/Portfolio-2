@@ -7,19 +7,22 @@
 .scroll-stack-inner {
   position: relative;
   width: 100%;
-  padding-top: 4vh;
-  padding-bottom: 50vh; /* creates the runway so all cards stack and lock at the top */
+  padding-top: 2vh;
+  padding-bottom: 12vh;
 }
 
 .scroll-stack-card {
-  position: relative;
+  position: sticky;
   width: 100%;
   box-sizing: border-box;
+}
+
+.scroll-stack-card-inner {
+  width: 100%;
   transform-origin: top center;
   will-change: transform;
   backface-visibility: hidden;
-  -webkit-transform: translateZ(0);
-  transform: translateZ(0);
+  transform: translate3d(0, 0, 0);
 }
 
 .scroll-stack-end {
