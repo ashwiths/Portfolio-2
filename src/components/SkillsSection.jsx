@@ -1,89 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-
-const bentoCategories = [
-  {
-    title: 'REACT ARCHITECTURE',
-    badge: 'CORE PILLAR',
-    items: [
-      { name: 'Bible', url: 'https://bible.savee.space' },
-      { name: 'MalwareScan', url: 'https://safe.savee.space' },
-      { name: 'AshDrop', url: 'https://drop.savee.space' },
-      { name: 'FontPair', url: 'https://font.savee.space' },
-      { name: 'TypeMaster', url: 'https://type.savee.space' },
-      { name: 'Heal & Play', url: 'https://www.savee.space' },
-      { name: 'BlueLab', url: 'https://www.bluelabtech.space' },
-      { name: 'NetCheck', url: 'https://check.bluelabtech.space' },
-      { name: 'DevKit', url: 'https://dev.bluelabtech.space' },
-      { name: 'ProjectHub', url: 'https://projecthub.bluelabtech.space' },
-      { name: 'SheetHub', url: 'https://sheethub.bluelabtech.space' },
-    ],
-    description: 'Specialized in building high-performance client applications, custom component libraries, and immersive desktop/mobile interfaces.',
-    stat: '100% RESPONSIVE',
-    colSpan: 'lg:col-span-7',
-  },
-  {
-    title: 'REACT NATIVE',
-    badge: 'MOBILE APPS',
-    items: [
-      { name: 'Crickstreet', url: '/crickstreet.apk', download: true },
-      { name: 'Todo', url: '/todo.apk', download: true },
-    ],
-    description: 'Specialized in React Native mobile app development. Built Crickstreet — online cricket score tracking app, and Todo — smart productivity & task manager.',
-    stat: 'ANDROID RELEASE',
-    colSpan: 'lg:col-span-5',
-  },
-  {
-    title: 'WINDOWS APPLICATION',
-    badge: 'NATIVE DESKTOP',
-    items: [
-      { name: 'Custon', url: 'https://custon.savee.space' },
-      'Tauri',
-      'Rust',
-      'Vite',
-    ],
-    description: 'Engineered high-performance Windows desktop applications. Built Custon desktop app using Tauri, Rust, and Vite.',
-    stat: 'WINDOWS X64',
-    colSpan: 'lg:col-span-6',
-  },
-  {
-    title: 'ANTIGRAVITY EXTENSION',
-    badge: 'IDE EXTENSION',
-    items: [
-      { name: 'Custom Switcher', url: 'https://open-vsx.org/extension/ashil/custom-switcher' },
-      'Open VSX',
-      'VS Code API',
-      'SecretStorage',
-      'TypeScript',
-      'Shortcuts',
-    ],
-    description: 'Native account management and authentication assistant built for Google Antigravity IDE. Multi-account fast switching with SecretStorage security and Open VSX release.',
-    stat: 'OPEN VSX',
-    colSpan: 'lg:col-span-6',
-  },
-  {
-    title: 'CHROME EXTENSION',
-    badge: 'BROWSER TOOLS',
-    items: [
-      { name: 'ChromeSwitch', url: 'https://chromeswitch.savee.space' },
-      'Manifest V3',
-      'Chrome API',
-      'JavaScript',
-      'Shortcuts',
-    ],
-    description: 'Built high-productivity browser tools. Created ChromeSwitch — instant keyboard-driven profile switcher with session preservation.',
-    stat: 'MANIFEST V3',
-    colSpan: 'lg:col-span-6',
-  },
-  {
-    title: 'UI/UX DESIGN',
-    badge: 'USER EXPERIENCE',
-    items: ['Figma', 'Design Systems', 'Wireframing', 'Prototyping', 'User Research'],
-    description: 'Crafting intuitive user interfaces, high-fidelity interactive prototypes, design systems, and cohesive user journeys.',
-    stat: 'FIGMA & SYSTEMS',
-    colSpan: 'lg:col-span-6',
-  },
-];
+import bentoCategories from '../data/bentoCategories.json';
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -166,7 +83,7 @@ export function SkillsSection() {
           </h2>
         </motion.div>
 
-        {/* Bento Grid (6-Card Dual-Column Layout) */}
+        {/* Bento Grid (Dual-Column Layout) */}
         <motion.div
           variants={containerVariants}
           initial="hidden"

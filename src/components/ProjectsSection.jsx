@@ -7,94 +7,97 @@ import useDeviceType from '../hooks/useDeviceType';
 const projects = [
   {
     number: '01',
+    title: 'Taskapp',
+    category: 'NATIVE DESKTOP / TASKBAR LAUNCHER',
+    demoUrl: '/Taskapp_0.1.0_x64-setup.exe',
+    download: 'Taskapp_0.1.0_x64-setup.exe',
+    demoLabel: 'DOWNLOAD .EXE',
+    description:
+      'Multi-account Windows taskbar launcher built with Tauri and Rust. Isolates Chrome and Edge browser profiles into dedicated taskbar shortcuts with custom .ico icon conversion, PIN lock security, and support for up to 100 profiles.',
+    tech: [
+      'Tauri',
+      'Rust',
+      'React 19',
+      'TypeScript',
+      'Three.js',
+      'Tailwind CSS',
+      'Vite',
+    ],
+    metrics: [
+      { label: 'FUNCTION', value: 'Taskbar Profile Launcher' },
+      { label: 'CAPACITY', value: 'Up to 100 Isolated Apps' },
+      { label: 'PLATFORM', value: 'Windows x64 (NSIS .exe)' },
+    ],
+  },
+  {
+    number: '02',
     title: 'Custon',
-    category: 'PRODUCTIVITY / SHORTCUT ENGINE',
-    demoUrl: 'https://custon.savee.space/',
+    category: 'NATIVE DESKTOP / SHORTCUT ENGINE',
+    demoUrl: '/Custon_0.1.0_x64-setup.exe',
+    download: 'Custon_0.1.0_x64-setup.exe',
+    demoLabel: 'DOWNLOAD .EXE',
     githubUrl: 'https://github.com/ashwiths/Custon',
     description:
-      'Intelligent keyboard shortcut and workflow automation platform. Enables users to build, manage, and trigger custom command palettes, instant macros, and key bindings to automate complex actions with lightning speed.',
+      'Intelligent keyboard shortcut and workflow automation desktop app built with Tauri and Rust. Enables users to build, manage, and trigger custom command palettes, instant macros, and key bindings with lightning speed.',
     tech: [
+      'Tauri',
+      'Rust',
       'React.js',
       'TypeScript',
-      'Node.js',
       'Tailwind CSS',
-      'Keyboard API',
-      'REST APIs',
       'Vite',
     ],
     metrics: [
       { label: 'FUNCTION', value: 'Macro & Shortcut Engine' },
       { label: 'EXECUTION', value: 'Instant Trigger' },
-      { label: 'DOMAIN', value: 'custon.savee.space' },
-    ],
-  },
-  {
-    number: '02',
-    title: 'Antigravity Switcher',
-    category: 'ANTIGRAVITY IDE EXTENSION / UTILITY',
-    demoUrl: 'https://open-vsx.org/extension/ashil/custom-switcher',
-    githubUrl: 'https://github.com/ashwiths',
-    description:
-      'Native account management and authentication assistant built for Google Antigravity IDE. Provides a centralized interface for managing multiple Google/Antigravity accounts and quickly switching between saved accounts without using separate IDE instances or profile folders.',
-    tech: [
-      'TypeScript',
-      'React.js',
-      'Vite',
-      'Tailwind CSS',
-      'VS Code API',
-      'SecretStorage',
-      'Open VSX',
-    ],
-    metrics: [
-      { label: 'PERFORMANCE', value: 'Instant Hotkeys (Ctrl+1–4)' },
-      { label: 'SECURITY', value: 'VS Code SecretStorage' },
-      { label: 'DISTRIBUTION', value: 'Open VSX (v0.5.5)' },
+      { label: 'PLATFORM', value: 'Windows x64 (NSIS .exe)' },
     ],
   },
   {
     number: '03',
-    title: 'Heal & Play',
-    category: 'SOCIAL IMPACT / FINTECH GAMING',
-    demoUrl: 'https://www.savee.space/',
-    githubUrl: 'https://github.com/ashwiths/Goodthing',
+    title: 'Crickstreet',
+    category: 'MOBILE APPLICATION / CRICKET SCORING',
+    demoUrl: '/crickstreet.apk',
+    download: 'crickstreet.apk',
+    demoLabel: 'DOWNLOAD .APK',
+    githubUrl: 'https://github.com/ashwiths/Crickstreet',
     description:
-      'Gamified social impact and micro-donation platform supporting verified pediatric medical treatments. Integrates interactive browser mini-games with direct-to-hospital micro-funding verification and live transparent settlement tracking.',
+      'Real-time online cricket score tracking and street match management mobile app built with React Native and Expo. Features live scorecards, tournament mode, QR player scanning, MapLibre ground discovery, and Google GenAI assistance.',
     tech: [
-      'React.js',
+      'React Native',
+      'Expo',
       'TypeScript',
-      'Node.js',
-      'Tailwind CSS',
-      'Micro-Payments',
-      'REST APIs',
-      'Vite',
+      'Firebase',
+      'Expo Router',
+      'Google GenAI',
+      'MapLibre',
     ],
     metrics: [
-      { label: 'MISSION', value: 'Pediatric Care Fund' },
-      { label: 'MODEL', value: 'Micro-Donations' },
-      { label: 'DOMAIN', value: 'www.savee.space' },
+      { label: 'FUNCTION', value: 'Live Score & Tournaments' },
+      { label: 'FEATURES', value: 'QR Scan, Maps & AI Chat' },
+      { label: 'PLATFORM', value: 'Android APK (React Native)' },
     ],
   },
   {
     number: '04',
-    title: '3D Bible Experience',
-    category: '3D WEB EXPERIENCE / WEBGL',
-    demoUrl: 'https://bible.savee.space/',
-    githubUrl: 'https://github.com/ashwiths/Bible',
+    title: 'AAA isolutions',
+    category: 'AGENCY PLATFORM / 3D WEB EXPERIENCE',
+    demoUrl: 'https://aaa-isolution-landingpage-bay.vercel.app/',
+    githubUrl: 'https://github.com/ashwiths/AAA-isolution-landingpage',
     description:
-      'Immersive 3D Bible reading and sacred scripture exploration web platform. Engineered with interactive 3D spatial typography, WebGL lighting, smooth camera choreography, focus-mode reading layouts, and fluid chapter navigation.',
+      'Cinematic digital agency platform for AAA isolutions featuring an interactive Three.js intro tunnel, GSAP ScrollTrigger choreography, Lenis smooth scrolling, bilingual EN/FR state, and client contact integration.',
     tech: [
+      'Next.js 16',
+      'TypeScript',
       'Three.js',
-      'WebGL',
-      'React.js',
-      'GLSL Shaders',
-      'Framer Motion',
-      'Tailwind CSS',
-      'Vite',
+      'GSAP',
+      'Lenis',
+      'React 19',
     ],
     metrics: [
-      { label: 'RENDER ENGINE', value: 'Three.js / WebGL' },
-      { label: 'DOMAIN', value: 'bible.savee.space' },
-      { label: 'INTERACTION', value: '3D Spatial Reading' },
+      { label: 'RENDER ENGINE', value: 'Three.js + GSAP' },
+      { label: 'SCROLL / I18N', value: 'Lenis rAF + EN/FR' },
+      { label: 'DOMAIN', value: 'aaa-isolution-landingpage-bay.vercel.app' },
     ],
   },
 ];
@@ -202,17 +205,18 @@ const MobileProjectCard = ({ project, index, total }) => {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-2.5 pt-1">
+          <div className="flex gap-2.5 pt-1">
             {project.demoUrl && (
               <a
                 href={project.demoUrl}
-                target="_blank"
+                download={project.download || undefined}
+                target={project.download ? undefined : '_blank'}
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center space-x-1.5 px-3 py-2.5 border border-[#D4AF37] bg-[#D4AF37] text-black text-[10px] font-semibold tracking-[0.18em] uppercase text-center"
+                className="flex-1 inline-flex items-center justify-center space-x-1.5 px-3 py-2.5 border border-[#D4AF37] bg-[#D4AF37] text-black text-[10px] font-semibold tracking-[0.18em] uppercase text-center"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                <span>VISIT LIVE</span>
-                <span className="text-xs">↗</span>
+                <span>{project.demoLabel || 'VISIT LIVE'}</span>
+                <span className="text-xs">{project.download ? '↓' : '↗'}</span>
               </a>
             )}
             {project.githubUrl && (
@@ -220,7 +224,7 @@ const MobileProjectCard = ({ project, index, total }) => {
                 href={project.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center space-x-1.5 px-3 py-2.5 border border-[#8C6D4F] bg-[#16120E] text-[#EAD8C7] text-[10px] font-medium tracking-[0.18em] uppercase text-center"
+                className="flex-1 inline-flex items-center justify-center space-x-1.5 px-3 py-2.5 border border-[#8C6D4F] bg-[#16120E] text-[#EAD8C7] text-[10px] font-medium tracking-[0.18em] uppercase text-center"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
                 <span>GITHUB</span>
@@ -391,13 +395,14 @@ export const ProjectsSection = () => {
                           {project.demoUrl && (
                             <a
                               href={project.demoUrl}
-                              target="_blank"
+                              download={project.download || undefined}
+                              target={project.download ? undefined : '_blank'}
                               rel="noopener noreferrer"
                               className="flex-1 inline-flex items-center justify-center space-x-2 px-5 py-3.5 border border-[#D4AF37] bg-[#D4AF37] hover:bg-[#c49f2c] text-black text-[11px] font-semibold tracking-[0.2em] uppercase transition-all duration-300 shadow-[0_0_20px_rgba(212,175,55,0.2)]"
                               style={{ fontFamily: "'Montserrat', sans-serif" }}
                             >
-                              <span>VISIT LIVE</span>
-                              <span className="text-xs">↗</span>
+                              <span>{project.demoLabel || 'VISIT LIVE'}</span>
+                              <span className="text-xs">{project.download ? '↓' : '↗'}</span>
                             </a>
                           )}
                           {project.githubUrl && (

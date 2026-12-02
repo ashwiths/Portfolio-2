@@ -1,0 +1,258 @@
+[
+  {
+    "title": "REACT ARCHITECTURE",
+    "badge": "CORE PILLAR",
+    "items": [
+      {
+        "name": "Bible",
+        "url": "https://bible.savee.space"
+      },
+      {
+        "name": "MalwareScan",
+        "url": "https://safe.savee.space"
+      },
+      {
+        "name": "AshDrop",
+        "url": "https://drop.savee.space"
+      },
+      {
+        "name": "FontPair",
+        "url": "https://font.savee.space"
+      },
+      {
+        "name": "TypeMaster",
+        "url": "https://type.savee.space"
+      },
+      {
+        "name": "Heal & Play",
+        "url": "https://www.savee.space"
+      },
+      {
+        "name": "BlueLab",
+        "url": "https://www.bluelabtech.space"
+      },
+      {
+        "name": "NetCheck",
+        "url": "https://check.bluelabtech.space"
+      },
+      {
+        "name": "DevKit",
+        "url": "https://dev.bluelabtech.space"
+      },
+      {
+        "name": "ProjectHub",
+        "url": "https://projecthub.bluelabtech.space"
+      },
+      {
+        "name": "SheetHub",
+        "url": "https://sheethub.bluelabtech.space"
+      },
+      {
+        "name": "AAA isolutions",
+        "url": "https://aaa-isolution-landingpage-bay.vercel.app"
+      },
+      {
+        "name": "CRM",
+        "url": "https://crm-green-phi.vercel.app"
+      },
+      {
+        "name": "QRify",
+        "url": "https://q-rify-pi.vercel.app"
+      },
+      {
+        "name": "Rupeeex",
+        "url": "https://rupeeex.vercel.app"
+      },
+      {
+        "name": "TerminalHub",
+        "url": "https://terminalhub.vercel.app"
+      },
+      {
+        "name": "LinkDownload",
+        "url": "https://linkdownload-orpin.vercel.app"
+      },
+      {
+        "name": "UnderGradsMedia",
+        "url": "https://undergradsmedia.vercel.app"
+      },
+      {
+        "name": "Custon Landing",
+        "url": "https://landing-custon.vercel.app"
+      },
+      {
+        "name": "ChromeSwitch Landing",
+        "url": "https://shortcut-landing.vercel.app"
+      },
+      {
+        "name": "Passion AI Tutor",
+        "url": "https://github.com/ashwiths/Passion_student_AI_Tutor"
+      },
+      {
+        "name": "Trip Planner",
+        "url": "https://github.com/ashwiths/Trip-planing"
+      },
+      {
+        "name": "Admit Dashboard",
+        "url": "https://github.com/ashwiths/admit-dashboard"
+      },
+      {
+        "name": "Expense Tracker",
+        "url": "https://github.com/ashwiths/tracker"
+      },
+      {
+        "name": "Null Media",
+        "url": "https://github.com/ashwiths/null-media"
+      },
+      {
+        "name": "CodeAlpha Portfolio",
+        "url": "https://github.com/ashwiths/code-alpa-1"
+      },
+      {
+        "name": "Portfolio v1",
+        "url": "https://portfolio-sand-mu-4damdtzevl.vercel.app"
+      }
+    ],
+    "description": "Specialized in building high-performance client applications, custom component libraries, and immersive desktop/mobile interfaces.",
+    "stat": "100% RESPONSIVE",
+    "colSpan": "lg:col-span-7"
+  },
+  {
+    "title": "REACT NATIVE",
+    "badge": "MOBILE APPS",
+    "items": [
+      {
+        "name": "Crickstreet",
+        "url": "/crickstreet.apk",
+        "download": true
+      },
+      {
+        "name": "Todo",
+        "url": "/todo.apk",
+        "download": true
+      },
+      {
+        "name": "Marker Detection",
+        "url": "https://github.com/ashwiths/marker-detection-app"
+      }
+    ],
+    "description": "Specialized in React Native mobile app development. Built Crickstreet — online cricket score tracking app, Todo — smart productivity & task manager, and Marker Detection — camera-based custom marker scanner.",
+    "stat": "ANDROID RELEASE",
+    "colSpan": "lg:col-span-5"
+  },
+  {
+    "title": "WINDOWS APPLICATION",
+    "badge": "NATIVE DESKTOP",
+    "items": [
+      {
+        "name": "Custon",
+        "url": "https://custon.savee.space"
+      },
+      {
+        "name": "Taskapp",
+        "url": "/Taskapp_0.1.0_x64-setup.exe",
+        "download": "Taskapp_0.1.0_x64-setup.exe"
+      },
+      {
+        "name": "Civic Platform",
+        "url": "https://github.com/ashwiths/civic-main"
+      },
+      "Tauri",
+      "Rust",
+      "Vite"
+    ],
+    "description": "Engineered high-performance Windows desktop applications. Built Custon, Taskapp, and Civic Platform desktop apps using Tauri, Rust, and Vite.",
+    "stat": "WINDOWS X64",
+    "colSpan": "lg:col-span-6"
+  },
+  {
+    "title": "ANTIGRAVITY EXTENSION",
+    "badge": "IDE EXTENSION",
+    "items": [
+      {
+        "name": "Custom Switcher",
+        "url": "https://open-vsx.org/extension/ashil/custom-switcher"
+      },
+      "Open VSX",
+      "VS Code API",
+      "SecretStorage",
+      "TypeScript",
+      "Shortcuts"
+    ],
+    "description": "Native account management and authentication assistant built for Google Antigravity IDE. Multi-account fast switching with SecretStorage security and Open VSX release.",
+    "stat": "OPEN VSX",
+    "colSpan": "lg:col-span-6"
+  },
+  {
+    "title": "CHROME EXTENSION",
+    "badge": "BROWSER TOOLS",
+    "items": [
+      {
+        "name": "ChromeSwitch",
+        "url": "https://chromeswitch.savee.space"
+      },
+      "Manifest V3",
+      "Chrome API",
+      "JavaScript",
+      "Shortcuts"
+    ],
+    "description": "Built high-productivity browser tools. Created ChromeSwitch — instant keyboard-driven profile switcher with session preservation.",
+    "stat": "MANIFEST V3",
+    "colSpan": "lg:col-span-6"
+  },
+  {
+    "title": "UI/UX DESIGN",
+    "badge": "USER EXPERIENCE",
+    "items": [
+      "Figma",
+      "Design Systems",
+      "Wireframing",
+      "Prototyping",
+      "User Research"
+    ],
+    "description": "Crafting intuitive user interfaces, high-fidelity interactive prototypes, design systems, and cohesive user journeys.",
+    "stat": "FIGMA & SYSTEMS",
+    "colSpan": "lg:col-span-6"
+  },
+  {
+    "title": "BACKEND & SYSTEMS",
+    "badge": "SERVER ARCHITECTURE",
+    "items": [
+      {
+        "name": "Slooze Backend",
+        "url": "https://github.com/ashwiths/slooze-backend"
+      },
+      {
+        "name": "Null Project",
+        "url": "https://github.com/ashwiths/null-project"
+      },
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT"
+    ],
+    "description": "Designed scalable REST APIs and backend services with authentication, database modeling, and file processing using Node.js, Express, and MongoDB.",
+    "stat": "NODE & EXPRESS",
+    "colSpan": "lg:col-span-6"
+  },
+  {
+    "title": "AI & AUTOMATION",
+    "badge": "ML & WORKFLOWS",
+    "items": [
+      {
+        "name": "GenAI Malware Detection",
+        "url": "https://github.com/ashwiths/GenAI-Malware-Detection"
+      },
+      {
+        "name": "Student Feedback Automation",
+        "url": "https://github.com/ashwiths/student-feedback-automation"
+      },
+      "Python",
+      "Scikit-Learn",
+      "Pandas",
+      "Automation"
+    ],
+    "description": "Built machine learning security models and workflow automation pipelines using Python, Scikit-Learn, Pandas, and no-code integrations.",
+    "stat": "PYTHON & NO-CODE",
+    "colSpan": "lg:col-span-6"
+  }
+]

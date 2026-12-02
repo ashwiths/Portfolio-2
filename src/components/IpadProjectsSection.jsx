@@ -119,17 +119,18 @@ export const IpadProjectCard = ({ project, index, total }) => {
             </div>
 
             {/* CTAs */}
-            <div className="grid grid-cols-2 gap-2.5 pt-1">
+            <div className="flex gap-2.5 pt-1">
               {project.demoUrl && (
                 <a
                   href={project.demoUrl}
-                  target="_blank"
+                  download={project.download || undefined}
+                  target={project.download ? undefined : '_blank'}
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center space-x-1.5 px-4 py-3 border border-[#D4AF37] bg-[#D4AF37] hover:bg-[#c49f2c] text-black text-[10.5px] font-semibold tracking-[0.18em] uppercase text-center transition-colors"
+                  className="flex-1 inline-flex items-center justify-center space-x-1.5 px-4 py-3 border border-[#D4AF37] bg-[#D4AF37] hover:bg-[#c49f2c] text-black text-[10.5px] font-semibold tracking-[0.18em] uppercase text-center transition-colors"
                   style={{ fontFamily: "'Montserrat', sans-serif" }}
                 >
-                  <span>VISIT LIVE</span>
-                  <span className="text-xs">↗</span>
+                  <span>{project.demoLabel || 'VISIT LIVE'}</span>
+                  <span className="text-xs">{project.download ? '↓' : '↗'}</span>
                 </a>
               )}
               {project.githubUrl && (
@@ -137,7 +138,7 @@ export const IpadProjectCard = ({ project, index, total }) => {
                   href={project.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center space-x-1.5 px-4 py-3 border border-[#8C6D4F] bg-[#16120E] hover:border-[#D4AF37] text-[#EAD8C7] hover:text-white text-[10.5px] font-medium tracking-[0.18em] uppercase text-center transition-colors"
+                  className="flex-1 inline-flex items-center justify-center space-x-1.5 px-4 py-3 border border-[#8C6D4F] bg-[#16120E] hover:border-[#D4AF37] text-[#EAD8C7] hover:text-white text-[10.5px] font-medium tracking-[0.18em] uppercase text-center transition-colors"
                   style={{ fontFamily: "'Montserrat', sans-serif" }}
                 >
                   <span>GITHUB</span>
