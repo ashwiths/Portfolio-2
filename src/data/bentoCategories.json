@@ -156,6 +156,10 @@
         "name": "Civic Platform",
         "url": "https://github.com/ashwiths/civic-main"
       },
+      {
+        "name": "USB Guard",
+        "url": "https://github.com/ashwiths/USB-guard"
+      },
       "Tauri",
       "Rust",
       "Vite"
