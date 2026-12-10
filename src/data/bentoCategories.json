@@ -110,6 +110,10 @@
       {
         "name": "Portfolio v1",
         "url": "https://portfolio-sand-mu-4damdtzevl.vercel.app"
+      },
+      {
+        "name": "USB Guard",
+        "url": "https://guard.savee.space"
       }
     ],
     "description": "Specialized in building high-performance client applications, custom component libraries, and immersive desktop/mobile interfaces.",
@@ -156,11 +160,15 @@
         "name": "Civic Platform",
         "url": "https://github.com/ashwiths/civic-main"
       },
+      {
+        "name": "USB Guard",
+        "url": "https://guard.savee.space"
+      },
       "Tauri",
       "Rust",
       "Vite"
     ],
-    "description": "Engineered high-performance Windows desktop applications. Built Custon, Taskapp, and Civic Platform desktop apps using Tauri, Rust, and Vite.",
+    "description": "Engineered high-performance Windows desktop applications. Built Custon, Taskapp, Civic Platform, and USB Guard desktop apps using Tauri, Rust, and Vite.",
     "stat": "WINDOWS X64",
     "colSpan": "lg:col-span-6"
   },

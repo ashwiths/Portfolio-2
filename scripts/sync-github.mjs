@@ -58,6 +58,9 @@ const REPO_ALIASES = {
   fontpair: 'FontPair',
   Terminalhub: 'TerminalHub',
   undergradsmedia: 'UnderGradsMedia',
+  Taskapp: 'Taskapp',
+  'USB-guard': 'USB Guard',
+  'USB-LANDING-PAGE': 'USB Guard',
 };
 
 function normalizeKey(value) {
