@@ -100,7 +100,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "master"
+    "default_branch": "master",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1447378147,
@@ -203,7 +210,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "master"
+    "default_branch": "master",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1054552387,
@@ -306,7 +320,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 836542744,
@@ -409,7 +430,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1174974040,
@@ -480,7 +508,7 @@
     "deployments_url": "https://api.github.com/repos/ashwiths/ashwiths/deployments",
     "created_at": "2026-03-07T04:00:56Z",
     "updated_at": "2026-10-10T19:20:13Z",
-    "pushed_at": "2026-12-10T02:19:48Z",
+    "pushed_at": "2026-12-11T05:13:21Z",
     "git_url": "git://github.com/ashwiths/ashwiths.git",
     "ssh_url": "git@github.com:ashwiths/ashwiths.git",
     "clone_url": "https://github.com/ashwiths/ashwiths.git",
@@ -512,7 +540,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 900934620,
@@ -615,7 +650,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1239005611,
@@ -718,7 +760,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1352775776,
@@ -821,7 +870,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1478075174,
@@ -924,7 +980,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 1,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 902613473,
@@ -1027,7 +1090,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1271243693,
@@ -1130,7 +1200,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "master"
+    "default_branch": "master",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1031620269,
@@ -1233,7 +1310,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "Customer-Relationship-Management-System-for-E-commerce-ashwiths"
+    "default_branch": "Customer-Relationship-Management-System-for-E-commerce-ashwiths",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1382184706,
@@ -1336,7 +1420,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1302439770,
@@ -1439,7 +1530,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1191444066,
@@ -1542,7 +1640,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1247040366,
@@ -1645,7 +1750,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "master"
+    "default_branch": "master",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1249657560,
@@ -1748,7 +1860,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1128853559,
@@ -1851,7 +1970,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1241613829,
@@ -1954,7 +2080,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "master"
+    "default_branch": "master",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1315776146,
@@ -2057,7 +2190,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1243937673,
@@ -2160,7 +2300,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 958747295,
@@ -2263,7 +2410,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1221254980,
@@ -2366,7 +2520,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 903500781,
@@ -2469,7 +2630,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 903429710,
@@ -2572,7 +2740,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 898004182,
@@ -2675,7 +2850,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1047370835,
@@ -2778,7 +2960,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1047371522,
@@ -2881,7 +3070,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1174325053,
@@ -2984,7 +3180,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1254310314,
@@ -3055,13 +3258,13 @@
     "deployments_url": "https://api.github.com/repos/ashwiths/Portfolio-2/deployments",
     "created_at": "2026-05-30T12:07:35Z",
     "updated_at": "2026-10-08T15:54:14Z",
-    "pushed_at": "2026-12-10T13:22:39Z",
+    "pushed_at": "2026-12-10T20:22:29Z",
     "git_url": "git://github.com/ashwiths/Portfolio-2.git",
     "ssh_url": "git@github.com:ashwiths/Portfolio-2.git",
     "clone_url": "https://github.com/ashwiths/Portfolio-2.git",
     "svn_url": "https://github.com/ashwiths/Portfolio-2",
     "homepage": "https://portfolio-2-six-iota.vercel.app",
-    "size": 19780,
+    "size": 19784,
     "stargazers_count": 0,
     "watchers_count": 0,
     "language": "JavaScript",
@@ -3087,7 +3290,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1170381296,
@@ -3190,7 +3400,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1448083437,
@@ -3293,7 +3510,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1265492213,
@@ -3396,7 +3620,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1186559565,
@@ -3499,7 +3730,14 @@
     "forks": 1,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1363190561,
@@ -3602,7 +3840,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1219926281,
@@ -3705,7 +3950,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1244863043,
@@ -3808,7 +4060,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "stable-working-build"
+    "default_branch": "stable-working-build",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1153267977,
@@ -3911,7 +4170,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1167339425,
@@ -4014,7 +4280,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1455740939,
@@ -4117,7 +4390,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1169084839,
@@ -4220,7 +4500,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "master"
+    "default_branch": "master",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 903422013,
@@ -4323,7 +4610,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1127119319,
@@ -4426,7 +4720,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1246051075,
@@ -4529,7 +4830,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1267690756,
@@ -4632,7 +4940,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1237096680,
@@ -4735,7 +5050,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1482811631,
@@ -4812,7 +5134,7 @@
     "clone_url": "https://github.com/ashwiths/USB-guard.git",
     "svn_url": "https://github.com/ashwiths/USB-guard",
     "homepage": null,
-    "size": 6558,
+    "size": 6576,
     "stargazers_count": 0,
     "watchers_count": 0,
     "language": "TypeScript",
@@ -4838,7 +5160,14 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   },
   {
     "id": 1491745569,
@@ -4915,7 +5244,7 @@
     "clone_url": "https://github.com/ashwiths/USB-LANDING-PAGE.git",
     "svn_url": "https://github.com/ashwiths/USB-LANDING-PAGE",
     "homepage": "https://usb-landing-page.vercel.app",
-    "size": 0,
+    "size": 4512,
     "stargazers_count": 0,
     "watchers_count": 0,
     "language": "JavaScript",
@@ -4941,6 +5270,13 @@
     "forks": 0,
     "open_issues": 0,
     "watchers": 0,
-    "default_branch": "main"
+    "default_branch": "main",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "push": false,
+      "triage": false,
+      "pull": false
+    }
   }
 ]
