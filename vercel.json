@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/28122005",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/28122005/",
+      "destination": "/index.html"
+    }
+  ]
+}

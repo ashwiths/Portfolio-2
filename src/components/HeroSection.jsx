@@ -1,6 +1,11 @@
+import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import AshilSignature from './AshilSignature';
 import bgImg from '../assets/background.png';
+import {
+  PORTFOLIO_RESUME_UPDATED_EVENT,
+  resolvePortfolioResumeSource,
+} from '../utils/resumeHistoryStore';
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -34,6 +39,44 @@ const navItems = [
 ];
 
 export const HeroSection = () => {
+  const [resumeTarget, setResumeTarget] = useState({
+    href: '/resume.pdf',
+    downloadName: 'INFANT_ASHIL_A_UPDATED_RESUME.pdf',
+    objectUrl: null,
+  });
+
+  useEffect(() => {
+    let cancelled = false;
+    async function syncResumeSource() {
+      const resolved = await resolvePortfolioResumeSource('INFANT_ASHIL_A_UPDATED_RESUME.pdf');
+      if (cancelled) {
+        if (resolved.objectUrl) URL.revokeObjectURL(resolved.objectUrl);
+        return;
+      }
+      setResumeTarget((prev) => {
+        if (prev.objectUrl && prev.objectUrl !== resolved.objectUrl) {
+          URL.revokeObjectURL(prev.objectUrl);
+        }
+        return resolved;
+      });
+    }
+    syncResumeSource();
+    window.addEventListener(PORTFOLIO_RESUME_UPDATED_EVENT, syncResumeSource);
+    window.addEventListener('storage', syncResumeSource);
+    return () => {
+      cancelled = true;
+      window.removeEventListener(PORTFOLIO_RESUME_UPDATED_EVENT, syncResumeSource);
+      window.removeEventListener('storage', syncResumeSource);
+    };
+  }, []);
+
+  useEffect(() => {
+    const url = resumeTarget.objectUrl;
+    return () => {
+      if (url) URL.revokeObjectURL(url);
+    };
+  }, [resumeTarget.objectUrl]);
+
   return (
     <section
       id="hero"
@@ -139,8 +182,8 @@ export const HeroSection = () => {
 
               {/* Download Resume Button */}
               <motion.a
-                href="/resume.pdf"
-                download="INFANT_ASHIL_A_UPDATED_RESUME.pdf"
+                href={resumeTarget.href}
+                download={resumeTarget.downloadName}
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.02 }}

@@ -10,13 +10,26 @@ import SkillsSection from './components/SkillsSection';
 import ExperienceSection from './components/ExperienceSection';
 import ContactSection from './components/ContactSection';
 import ResumeModal from './components/ResumeModal';
+import ResumeWorkspace from './pages/ResumeWorkspace';
+
+const normalizePath = (pathname) => pathname.replace(/\/+$/, '') || '/';
 
 export default function App() {
-  const [isLoading, setIsLoading] = useState(true);
+  const [pathname, setPathname] = useState(() => normalizePath(window.location.pathname));
+  const isWorkspaceRoute = pathname === '/28122005';
+  const [isLoading, setIsLoading] = useState(() => pathname !== '/28122005');
 
-  // Initialize single global Lenis smooth scroll with FPS throttling
   useEffect(() => {
-    if (isLoading) return;
+    const handlePopState = () => {
+      setPathname(normalizePath(window.location.pathname));
+    };
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
+
+  // Initialize single global Lenis smooth scroll on main portfolio route
+  useEffect(() => {
+    if (isWorkspaceRoute || isLoading) return;
 
     const lenis = new Lenis({
       duration: 1.0,
@@ -40,7 +53,11 @@ export default function App() {
       cancelAnimationFrame(rafId);
       delete window.__lenis;
     };
-  }, [isLoading]);
+  }, [isWorkspaceRoute, isLoading]);
+
+  if (isWorkspaceRoute) {
+    return <ResumeWorkspace />;
+  }
 
   return (
     <>

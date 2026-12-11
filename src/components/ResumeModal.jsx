@@ -1,15 +1,57 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Download, ExternalLink } from 'lucide-react';
+import {
+  PORTFOLIO_RESUME_UPDATED_EVENT,
+  resolvePortfolioResumeSource,
+} from '../utils/resumeHistoryStore';
 
 export default function ResumeModal() {
   const [isOpen, setIsOpen] = useState(false);
+  const [resumeTarget, setResumeTarget] = useState({
+    href: '/resume.pdf',
+    iframeSrc: '/resume.pdf#toolbar=1',
+    downloadName: 'INFANT ASHIL A UPDATED RESUME.pdf',
+    objectUrl: null,
+  });
 
   useEffect(() => {
     const handleOpen = () => setIsOpen(true);
     window.addEventListener('open-resume', handleOpen);
     return () => window.removeEventListener('open-resume', handleOpen);
   }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    async function syncResumeSource() {
+      const resolved = await resolvePortfolioResumeSource('INFANT ASHIL A UPDATED RESUME.pdf');
+      if (cancelled) {
+        if (resolved.objectUrl) URL.revokeObjectURL(resolved.objectUrl);
+        return;
+      }
+      setResumeTarget((prev) => {
+        if (prev.objectUrl && prev.objectUrl !== resolved.objectUrl) {
+          URL.revokeObjectURL(prev.objectUrl);
+        }
+        return resolved;
+      });
+    }
+    syncResumeSource();
+    window.addEventListener(PORTFOLIO_RESUME_UPDATED_EVENT, syncResumeSource);
+    window.addEventListener('storage', syncResumeSource);
+    return () => {
+      cancelled = true;
+      window.removeEventListener(PORTFOLIO_RESUME_UPDATED_EVENT, syncResumeSource);
+      window.removeEventListener('storage', syncResumeSource);
+    };
+  }, []);
+
+  useEffect(() => {
+    const url = resumeTarget.objectUrl;
+    return () => {
+      if (url) URL.revokeObjectURL(url);
+    };
+  }, [resumeTarget.objectUrl]);
 
   return (
     <AnimatePresence>
@@ -48,7 +90,7 @@ export default function ResumeModal() {
               </div>
               <div className="flex items-center gap-3">
                 <a 
-                  href="/resume.pdf"
+                  href={resumeTarget.href}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded border border-[#8C6D4F]/40 hover:border-[#D4AF37] text-[#C4B5A5] hover:text-[#FFF5EB] text-xs font-medium tracking-wider uppercase transition-colors cursor-pointer"
@@ -57,8 +99,8 @@ export default function ResumeModal() {
                   <span>Open New Tab</span>
                 </a>
                 <a 
-                  href="/resume.pdf"
-                  download="INFANT ASHIL A UPDATED RESUME.pdf"
+                  href={resumeTarget.href}
+                  download={resumeTarget.downloadName}
                   className="flex items-center gap-2 px-4 py-1.5 rounded bg-[#8C6D4F]/30 hover:bg-[#8C6D4F]/50 border border-[#8C6D4F]/70 hover:border-[#D4AF37] text-[#EAD8C7] hover:text-white text-xs font-medium tracking-wider uppercase transition-all shadow-[0_0_15px_rgba(212,175,55,0.15)] cursor-pointer"
                 >
                   <Download size={14} />
@@ -77,7 +119,7 @@ export default function ResumeModal() {
             {/* PDF Viewer Container */}
             <div className="flex-1 w-full h-full bg-[#141210] relative">
               <iframe 
-                src="/resume.pdf#toolbar=1" 
+                src={resumeTarget.iframeSrc}
                 title="Infant Ashil Resume PDF" 
                 className="w-full h-full rounded-b-2xl border-0"
               />
