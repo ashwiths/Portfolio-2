@@ -114,6 +114,10 @@
       {
         "name": "USB Guard",
         "url": "https://guard.savee.space"
+      },
+      {
+        "name": "Birthday Reminder",
+        "url": "https://github.com/ashwiths/Birthday-Reminder"
       }
     ],
     "description": "Specialized in building high-performance client applications, custom component libraries, and immersive desktop/mobile interfaces.",
